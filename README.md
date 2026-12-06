@@ -37,9 +37,17 @@ and changes so the final product was useful, feasible, and something I could be 
 
 ![Schematic](images/schematic.png)
 
-### PCB Routing
+### PCB
 
-![Routing](images/routing.png)
+| Complete | Copper Routing | Silkscreen Graphics |
+| - | - | - |
+| ![Complete](images/pcb.png) | ![Copper](images/copper.png) | ![Silkscreen](images/silkscreen.png) |
+
+### Board
+
+| Front | Back |
+| - | - |
+| ![Front](images/board_front.png) | ![Back](images/board_back.png) |
 
 ## BOM
 
