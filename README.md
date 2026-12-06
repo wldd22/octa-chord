@@ -51,5 +51,6 @@ Kailh Choc v1 Low Profile Switches (Burnt Orange)  |  Key switches  |  1  |  [Ne
 Chocfox CFX Choc Blank Keycaps (1U x 10pcs)  |  Keycaps  |  1  |  [NeoMacro](https://neomacro.in/products/chocfox-cfx-choc-blank-keycaps?variant=49467026833686)  |  $3.70  |  $3.70
 Hongyan EC11H 7CE20P1ZD20  |  5-Pin Vertical Rotary Encoder with Switch  |  2  |  [Robu](https://robu.in/product/hongyan-ec11h-7ce20p1zd20-rotary-encoder-with-push-button-switch-vertical-plug-in-5-pin/)  |  $0.70  |  $1.40
 2.54mm 1x40 Pin Male Header Strip  |  Pin header  |  1  |  [Robu](https://robu.in/product/2-54mm-1x40-pin-male-single-row-straight-long-header-strip-pack-of-3/)  |  $0.16  |  $0.16
+1N4148-T50A Switching Diodes | Key switch matrix diodes | 6 | [Robu](https://robu.in/product/1n4148-t50a-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/) | $0.04 | $0.24
 Estimated total shipping  |  -  |  1  |  -  |  -  |  $11.70
-TOTAL  |  |  |  |  |  $43.16
+TOTAL  |  |  |  |  |  $43.40
