@@ -14,6 +14,7 @@ Firmware in **KMK**
 - **Kailh Choc v1 Switches**: Key switches
 - **Chocfox CFX Choc Blank Keycaps**: Keycaps
 - **Hongyan EC11H 7CE20P1ZD20**: Rotary encoders
+- **1N4148-T50A Switching Diodes**: Key switch matrix diodes
 
 **Features**:
 - **12 capacitive touch pad keys**, one octave on a piano
