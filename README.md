@@ -2,7 +2,7 @@
 
 A 12-key MIDI keyboard with rotary encoders, key switches, and capacitive touch pads.
 
-![PCB](images/pcb.png)
+![Board](images/board_front.png)
 
 ## Details
 PCB made in **KiCad**<br>
