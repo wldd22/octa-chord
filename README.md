@@ -39,15 +39,18 @@ and changes so the final product was useful, feasible, and something I could be 
 
 ### PCB
 
-| Complete | Copper Routing | Silkscreen Graphics |
+| | | |
 | - | - | - |
-| ![Complete](images/pcb.png) | ![Copper](images/copper.png) | ![Silkscreen](images/silkscreen.png) |
+| Complete | ![Complete](images/pcb.png) |
+| Copper Routing | ![Copper](images/copper.png) |
+| Silkscreen Graphics | ![Silkscreen](images/silkscreen.png) |
 
 ### Board
 
-| Front | Back |
+| | |
 | - | - |
-| ![Front](images/board_front.png) | ![Back](images/board_back.png) |
+| Front | ![Front](images/board_front.png) |
+| Back | ![Back](images/board_back.png) |
 
 ## BOM
 
